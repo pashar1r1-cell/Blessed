@@ -1,0 +1,20 @@
+{
+  "name": "Senkuro",
+  "url": "https://senkuro.com",
+  "lang": "ru",
+  "sources": [
+    {
+      "name": "Senkuro",
+      "url": "https://senkuro.com/manga/{manga_id}",
+      "chapters": [
+        {
+          "name": "{chapter_name}",
+          "url": "https://senkuro.com/manga/{manga_id}/{chapter_id}",
+          "pages": [
+            "https://senkuro.com/manga/{manga_id}/{chapter_id}/{page_number}"
+          ]
+        }
+      ]
+    }
+  ]
+}
